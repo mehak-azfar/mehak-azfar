@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I'm Syeda Mehak Azfar! 👋
 
-<!--
-**mehak-azfar/mehak-azfar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning and exploring new technologies.
+
+💻 Skills & Technologies
+
+- C++
+- Java
+- HTML & CSS
+- PHP
+- MySQL
+
+📚 Currently Learning
+
+- Software Development
+- Data Structures & Algorithms
+- Database Management
+
+🎯 Goals
+
+- Improve my programming skills.
+- Build real-world projects.
+- Learn new technologies
